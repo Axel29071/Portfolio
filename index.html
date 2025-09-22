@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Portfolio</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+ <nav>
+    <ul>
+      <li><a href="#presentacion">Inicio</a></li>
+      <li><a href="#info">Información</a></li>
+      <li><a href="#conocimientos">Conocimientos</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#redes">Redes</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+  <main>
+    <section id="presentacion">
+      <h1>¡Hola! Soy Axel Batistuta</h1>
+      <img src="fotoperfil.png" alt="Foto de perfil" width="150" class="perfil">
+      <p>Estudiante de la UTN, tecnicatura en programación 💻.</p>
+    </section>
+
+    <section id="info">
+      <h2>Sobre mí</h2>
+      <p>Me encuentro en el segundo año de la Tecnicatura en Programación en la Universidad Tecnológica Nacional (UTN).
+        Es un camino lleno de desafíos y aprendizajes constantes que me entusiasman mucho. Fuera del ámbito académico, valoro mucho mi tiempo libre.
+        Me gusta aprovecharlo para desconectar y recargar energías, y mi forma favorita de hacerlo es salir a pasear y compartir momentos de calidad con mi familia.
+      </p>
+    </section>
+
+    <section id="conocimientos">
+      <h2>Conocimientos</h2>
+
+      <h3>Lenguajes</h3>
+      <div class="grupo">
+        <div class="item">
+          <img src="c++.png" alt="C++" width="60">
+          <p>C++</p>
+        </div>
+        <div class="item">
+          <img src="csharp.png" alt="C#" width="70">
+          <p>C#</p>
+        </div>
+        <div class="item">
+          <img src="html5.png" alt="HTML 5">
+          <p>HTML 5 (en proceso...)</p>
+        </div>
+      </div>
+
+      <h3>Herramientas</h3>
+      <div class="grupo">
+        <div class="item">
+          <img src="vscode.png" alt="VS Code" width="60">
+          <p>VS Code</p>
+        </div>
+        <div class="item">
+          <img src="visualstudio.png" alt="Visual Studio" width="60">
+          <p>Visual Studio</p>
+        </div>
+        <div class="item">
+          <img src="codeblock.png" alt="Code::Block" width="60">
+          <p>Code::Block</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div class="proyectos">
+        <div class="proyecto">
+          <img src="dados.png" alt="Proyecto 1" width="100">
+          <p>Juego de dados con lógica en C++, útil para el entretenimiento de los participantes.</p>
+        </div>
+        <div class="proyecto">
+          <img src="tallermecanico.png" alt="Proyecto 2" width="150">
+          <p>Gestor de taller mecánico con lógica en C++, útil para organizar turnos, trabajos y sueldos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="redes">
+      <h2>Mis redes</h2>
+      <div class="redes">
+        <div class="red">
+          <img src="linkedin.png" alt="LinkedIn" width="80">
+          <p>LinkedIn: Axel Batistuta</p>
+        </div>
+        <div class="red">
+          <img src="github.png" alt="GitHub" width="40">
+          <p>GitHub: axel29071</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <form>
+        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre"><br>
+        <input type="email" id="email" name="email" placeholder="Tu email"><br>
+        <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje"></textarea><br>
+        <input type="submit" value="Enviar">
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
